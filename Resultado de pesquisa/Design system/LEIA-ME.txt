@@ -1,0 +1,29 @@
+REGISTRO DO BOARD DO MIRO — Grupo 4 / 100 AOJ / DX / Profa Tati
+https://miro.com/app/board/uXjVHnfGlt0=/
+Gerado em 29/12/2026. O board NÃO foi alterado — apenas lido.
+
+CONTEUDO DESTA PASTA
+--------------------
+00 - Conteudo completo do board.md
+    Transcricao textual integral dos 16 frames: todos os post-its, textos,
+    emojis da jornada, anotacoes dos prototipos e resumo da entrevista.
+    E a fonte de verdade: nada foi resumido ou omitido.
+
+01_capturas/
+    Capturas diretas do board, cada frame enquadrado e com zoom suficiente
+    para leitura (84% a 156%), em vez de um print unico do board inteiro.
+    Inclui os 5 prototipos do Figma e as 5 paginas do PDF da entrevista.
+
+02_reconstrucoes/
+    Quadros redesenhados em alta resolucao a partir do conteudo extraido,
+    mantendo o mesmo modelo (colunas, linhas, cores dos post-its) e os
+    mesmos valores. Resolve o problema dos post-its pequenos demais:
+    na Jornada AS IS os post-its originais tem ~21x24 px de board e ficam
+    ilegiveis em qualquer print do quadro inteiro.
+      02 - Matriz CSD (reconstruido).png        7320 x 2824
+      03 - Persona (reconstruido).png           5340 x 2992
+      05 - Jornada AS IS (reconstruido).png     5390 x 5917
+      07 - Solucao (reconstruido).png           2680 x 3080
+      13 - Design System (sintese).png          4960 x 3400
+
+Board completo em PDF: "Board completo.pdf" (todas as imagens em sequencia).
